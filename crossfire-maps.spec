@@ -1,5 +1,5 @@
 %define version 1.70.0
-%define release 2
+%define release 3
 
 Name:		crossfire-maps
 Version:	%{version}
